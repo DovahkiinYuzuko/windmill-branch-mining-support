@@ -19,6 +19,13 @@
 !*/gradle/wrapper/gradle-wrapper.jar
 !*/gradle/wrapper/gradle-wrapper.properties
 
+!*/.gitattributes
+!*/build.gradle.kts
+!*/settings.gradle.kts
+!*/gradle.properties
+!*/gradlew
+!*/gradlew.bat
+
 !*/src/
 !*/src/**/
 !*/src/**
