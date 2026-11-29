@@ -63,8 +63,6 @@ Required dependencies:
 
 ## Notes & Limitations
 
-## Notes & Limitations
-
 | Limitation | Why it is designed this way | Workaround |
 | --- | --- | --- |
 | **Existing origin IDs cannot be overwritten**<br>(Unique across all dimensions, case-sensitive) | Prevents accidentally overwriting and losing an existing mining origin when reusing a common name like `main` in another dimension or base. | Remove the old origin first with `/wbms remove <name>` before registering it again. Use prefixes such as `ow_main` or `nether_1` to organize multiple bases. |
