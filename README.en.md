@@ -72,7 +72,7 @@ Required dependencies:
 ## For Developers
 
 <details>
-<summery>Details</summery>
+<summary>Details</summary>
 
 ### Local Testing
 
