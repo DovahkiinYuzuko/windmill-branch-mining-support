@@ -31,4 +31,5 @@
 !*/src/**
 # .gitignores/root.gitignore
 !README.md
+!README.*.md
 !LICENSE

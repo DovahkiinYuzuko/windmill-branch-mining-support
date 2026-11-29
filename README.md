@@ -1,5 +1,7 @@
 # <img src="./assets/icon.png" width="48" align="absmiddle" alt="WBMS icon"> Windmill Branch Mining Support
 
+日本語 | [English](./README.en.md)
+
 指定した起点を中心に、風車型ブランチマイニングのガイドを出すようにするクライアントサイドのFabric Modです。    
 風車型初心者から慣れてる人にもオススメです。
 
@@ -88,7 +90,7 @@ Modローダー → Fabric
 
 ### リリース方法
 
-タグを打ってpushするとGitHubアクションが起動しビルドされます。
+タグ（`v*`）を打ってpushするとGitHubアクションが起動しビルドされます。
 
 例
 ```bash
