@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "wbms",
+  "version": "${version}",
+  "name": "Windmill Branch Mining Support",
+  "description": "Visual guide and HUD helper for windmill-style branch mining.",
+  "authors": [
+    "dovahkiinyuzuko"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/wbms/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      {
+        "value": "io.github.dovahkiinyuzuko.wbms.client.WindmillBranchMiningSupportClient",
+        "adapter": "kotlin"
+      }
+    ]
+  },
+  "mixins": [
+    {
+      "config": "wbms.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*",
+    "fabric-language-kotlin": "*"
+  }
+}

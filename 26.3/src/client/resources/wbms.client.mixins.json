@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "io.github.dovahkiinyuzuko.wbms.client.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "GameRendererMixin",
+    "LevelRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
