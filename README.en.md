@@ -73,6 +73,9 @@ Required dependencies:
 
 ## For Developers
 
+<details>
+<summery>Details</summery>
+
 ### Local Testing
 
 Run inside a version directory (`26.3` or `1.20.1`):
@@ -115,6 +118,13 @@ git push origin v1.20.1+1.20.1
 Each version directory contains `./<version>/src/main/resources/assets/wbms/lang/`.
 
 Use `en_us.json` as the reference file when adding a new locale.
+
+</details>
+
+## Reference
+
+The mining pattern in this mod follows the Windmill-type Branch Mining method popularized by てりぃ (Tery).
+- [Windmill-type Branch Mining Guide (Niconico, Japanese)](https://www.nicovideo.jp/watch/sm20956019)
 
 ## LICENSE
 

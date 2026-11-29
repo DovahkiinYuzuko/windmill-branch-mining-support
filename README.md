@@ -114,6 +114,11 @@ git push origin v1.0.1+1.20.1
 
 </details>
 
+## 参考・元ネタ
+
+本MODの掘削ルートは、てりぃ氏の風車型ブランチマイニング解説に準拠しています。
+- [【Minecraft】風車型ブランチマイニング 解説編（ニコニコ動画）](https://www.nicovideo.jp/watch/sm20956019)
+
 ## LICENSE
 
 [MIT](./LICENSE)
