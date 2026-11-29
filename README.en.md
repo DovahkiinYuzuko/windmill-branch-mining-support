@@ -107,7 +107,7 @@ git push origin v1.0.1+26.3
 
 # Build & release 1.20.1 only
 git tag v1.0.1+1.20.1
-git push origin v1.20.1+1.20.1
+git push origin v1.0.1+1.20.1
 
 ```
 
